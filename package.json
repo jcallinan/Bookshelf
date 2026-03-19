@@ -1,0 +1,31 @@
+{
+  "name": "bookshelf-app",
+  "version": "1.0.0",
+  "description": "Cross-platform book collecting app with SQLite — runs on web (sql.js) and mobile (expo-sqlite).",
+  "private": true,
+  "scripts": {
+    "start": "expo start",
+    "web": "expo start --web",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "build:web": "expo export --platform web"
+  },
+  "dependencies": {
+    "expo": "~52.0.0",
+    "expo-dev-client": "~5.0.20",
+    "expo-sqlite": "~15.1.0",
+    "expo-status-bar": "~2.0.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-native": "0.76.9",
+    "react-native-web": "~0.19.13"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.0",
+    "@types/react": "~18.3.12"
+  },
+  "notes": {
+    "sql.js": "Loaded at runtime from the Cloudflare CDN — no npm entry needed. See WebAdapter.js.",
+    "expo-sdk": "This targets Expo SDK 52 (React Native 0.76). Run 'npx expo install' after cloning to sync all peer deps to the correct versions for your SDK."
+  }
+}
