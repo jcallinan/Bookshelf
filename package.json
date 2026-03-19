@@ -11,7 +11,7 @@
     "build:web": "expo export --platform web"
   },
   "dependencies": {
-    "expo": "~52.0.0",
+    "expo": "~55.0.8",
     "expo-dev-client": "~5.0.20",
     "expo-sqlite": "~15.1.0",
     "expo-status-bar": "~2.0.0",
